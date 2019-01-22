@@ -8,7 +8,7 @@ Ponosen sem, da sem del te zgodbe in del te tradicije. Ponosen sem na ime, ki ga
 
 Drugi, bistveni del te zgodbe pa ste vsi Vi, ki cenite naše fotografije in se že toliko let vračate k nam, nam zaupate in z nami delite pomembne trenutke svojega življenja z željo, da jih za vedno ujamemo v naše objektive in da znova in znova zaživijo preko naših fotografij.
 
-# KJE NAS LAHKO OBIŠČETE
+## KJE NAS LAHKO OBIŠČETE
 
 Vičava 1, Volkmerjeva ulica 19, Ptuj
 
